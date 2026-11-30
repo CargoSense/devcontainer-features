@@ -13,6 +13,7 @@ jobs:
       matrix:
         features:
           - actionlint
+          - clickhouse-client
           - elixir-project
           - google-cloud-cli
           - node
@@ -37,6 +38,7 @@ jobs:
       matrix:
         features:
           - actionlint
+          - clickhouse-client
           - google-cloud-cli
           - node
           - postgresql-client
