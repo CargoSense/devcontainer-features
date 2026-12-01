@@ -1,0 +1,19 @@
+{
+  "install-trixie": {
+    "image": "debian:trixie",
+    "features": {
+      "clickhouse-client": {
+        "version": "latest"
+      }
+    }
+  },
+
+  "install-trixie-with-settings": {
+    "image": "debian:trixie",
+    "features": {
+      "clickhouse-client": {
+        "version": "26.8.51.4"
+      }
+    }
+  }
+}
